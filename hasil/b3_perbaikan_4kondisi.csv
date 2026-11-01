@@ -1,0 +1,9 @@
+kondisi,nama,kelas,metode,KB_sebelum,KB_sesudah,sigma_sebelum,sigma_sesudah
+gelap,teh_042.png,berat,gamma 0.5,3.37,2.78,40.9,33.4
+gelap,teh_022.png,ringan,gamma 0.5,4.33,3.33,43.4,37.4
+terang,teh_043.png,berat,gamma 1.8,4.63,5.11,28.8,41.1
+terang,teh_023.png,ringan,gamma 1.8,1.67,1.82,27.4,39.4
+kontras_rendah,teh_044.png,berat,regang p2-p98,1.74,1.85,14.4,67.0
+kontras_rendah,teh_024.png,ringan,regang p2-p98,2.51,2.66,15.9,78.9
+bayangan,teh_045.png,berat,CLAHE clip2 tile8,1.79,2.07,48.5,42.6
+bayangan,teh_025.png,ringan,CLAHE clip2 tile8,2.59,2.51,51.6,44.5
