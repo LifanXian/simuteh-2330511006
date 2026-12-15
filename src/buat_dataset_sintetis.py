@@ -4,8 +4,8 @@ Membangkitkan dataset citra sintetis daun teh untuk studi kasus SIMUTEH.
 Setiap mahasiswa memakai SEED = 4 digit terakhir NIM sehingga datanya berbeda.
 
 Keluaran (folder data/sintetis/):
-  citra/        citra berwarna hasil "pemotretan" (dengan gangguan cahaya dan derau)
-  bersih/       citra yang sama tanpa gangguan (acuan mutu)
+  citra/    citra berwarna hasil "pemotretan" (dengan gangguan cahaya dan derau)
+  bersih/   citra yang sama tanpa gangguan (acuan mutu)
   mask_daun/    mask area daun (255 = daun)
   mask_bercak/  mask area bercak penyakit (255 = bercak)
   label.csv     nama_file, kelas, kondisi_cahaya, persen_bercak
@@ -15,7 +15,7 @@ import csv
 import cv2
 import numpy as np
 
-SEED = 1006          # 4 digit terakhir NIM 2330511006
+SEED = 1006          # GANTI dengan 4 digit terakhir NIM Anda
 N_PER_KELAS = 20     # 20 citra x 3 kelas = 60 citra
 H, W = 480, 640
 KELAS = ["sehat", "ringan", "berat"]
@@ -67,7 +67,7 @@ def gambar_bercak(img, mask_daun, mask_bercak, kelas):
         cv2.circle(img, pusat, r + 2, (40, 80, 110), -1)    # tepi cokelat
         cv2.circle(img, pusat, r, warna, -1)
         cv2.circle(mask_bercak, pusat, r + 2, 255, -1)
-    mask_bercak &= mask_daun    # bercak hanya di daun
+    mask_bercak &= mask_daun                                # bercak hanya di daun
 
 
 def ganggu_cahaya(img, kondisi):
